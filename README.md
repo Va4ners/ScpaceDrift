@@ -5,7 +5,7 @@
 - Пушки стреляют автоматически, пробел не нужен.
 - P или Esc — пауза.
 
-![image alt]()
+![image alt](https://github.com/Va4ners/ScpaceDrift/blob/main/Esc.png?raw=true)
 
 
 ## Механики
