@@ -1,5 +1,5 @@
 # Космический дрейф — версия 3.3
-
+![image alt](https://github.com/Va4ners/ScpaceDrift/blob/main/startScrine.png?raw=true)
 ## Управление
 - WASD или стрелки — движение (работает на любой раскладке).
 - Пушки стреляют автоматически, пробел не нужен.
